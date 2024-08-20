@@ -1,1 +1,0 @@
-Wyst is a programming language designed for hacking, low-level programming, game development, and embedded systems.
